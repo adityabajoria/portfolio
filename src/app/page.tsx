@@ -165,7 +165,7 @@ export default function Page() {
 
           <div className="flex items-center gap-3">
             <a
-              href="/resume.pdf"
+              href="https://drive.google.com/file/d/1sEKMoBSvyWJLodJBJrxO45gtnxEkAhWu/view?usp=sharing"
               target="_blank"
               rel="noreferrer"
               className={cn(
@@ -381,7 +381,7 @@ export default function Page() {
               meta="Aug 2025 – Present"
               artifact={
                 <a
-                  href="/Adapters%20Bridge%20Vision%20Encoders%20via%20Shared%20Geometry%20(PI%20feedback%20draft).pdf"
+                  href="https://drive.google.com/file/d/111G_ohgw8ZQqL-snIEfFehGp7Br3e2fF/view"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group relative block h-full w-full overflow-hidden rounded-2xl"
@@ -1029,7 +1029,7 @@ function HomeTypedHero() {
         ].join(" ")}
       >
         <a
-          href="/resume.pdf"
+          href="https://drive.google.com/file/d/1sEKMoBSvyWJLodJBJrxO45gtnxEkAhWu/view"
           target="_blank"
           rel="noreferrer"
           className="rounded-full bg-[rgb(var(--accent))] px-7 py-3 text-xs font-semibold uppercase tracking-wider text-neutral-950 transition-transform duration-200 hover:-translate-y-0.5"
